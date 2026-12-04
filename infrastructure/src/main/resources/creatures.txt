@@ -1,0 +1,12 @@
+# id|name|element|grade|health|encounter weight|move:element:power[:effect:amount];...|optional charged move
+cinderkit|Cinderkit|EMBER|1|95|12|Coal Pounce:EMBER:24;Quickstep:NEUTRAL:19:BOOST:10
+mossmote|Mossmote|BLOOM|1|49|30|Leaf Flick:BLOOM:15;Tumble:NEUTRAL:12:HEAL:10
+reeflet|Reeflet|TIDE|2|56|25|Foam Jet:TIDE:18;Pebble Toss:NEUTRAL:14:SHIELD:10
+kilnback|Kilnback|EMBER|3|64|17|Furnace Breath:EMBER:24;Shell Ram:NEUTRAL:19:SHIELD:11
+orchidra|Orchidra|BLOOM|4|74|8|Crown of Thorns:BLOOM:25;Petal Spiral:NEUTRAL:23:HEAL:9
+astralray|Astralray|TIDE|5|82|3|Comet Current:TIDE:27;Starlight Sweep:NEUTRAL:24:BOOST:10|Starfall:NEUTRAL:42
+gustwing|Gustwing|GALE|2|57|14|Crosswind:GALE:19;Slipstream:NEUTRAL:14:BOOST:9
+voltrill|Voltrill|SPARK|3|62|11|Static Lunge:SPARK:22:INTERRUPT:0;Recharge:NEUTRAL:15:HEAL:11
+slatehorn|Slatehorn|STONE|4|76|8|Ridge Breaker:STONE:24:BREAK_SHIELD:0;Plated Charge:NEUTRAL:18:SHIELD:12
+fernshell|Fernshell|BLOOM|2|59|10|Bramble Drill:BLOOM:20:BREAK_SHIELD:0;Regrowth:NEUTRAL:13:HEAL:12
+chimefin|Chimefin|TIDE|3|66|7|Riptide Bell:TIDE:21:INTERRUPT:0;Resonance:NEUTRAL:16:BOOST:10

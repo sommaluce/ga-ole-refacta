@@ -1,0 +1,6 @@
+target/
+.DS_Store
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal

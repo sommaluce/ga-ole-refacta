@@ -1,0 +1,4 @@
+# id|name|description|creature:weight,creature:weight;stage two;fixed finale|detour pool
+bramble|Bramble Circuit|Follow the forest trail to a showdown with Orchidra.|mossmote:3,cinderkit:2,gustwing:2;reeflet:3,kilnback:1;orchidra:1|fernshell:3,slatehorn:2
+cinder|Cinder Crossing|Cross the hot springs and face Kilnback at the rim.|reeflet:3,cinderkit:2;mossmote:3,orchidra:2,voltrill:2;kilnback:1|chimefin:3,orchidra:2
+astral|Astral Reach|Reach the tidal observatory for a guaranteed Astralray encounter.|kilnback:3,reeflet:1,slatehorn:2;orchidra:3,reeflet:1;astralray:1|chimefin:3,astralray:1
